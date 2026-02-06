@@ -6,11 +6,11 @@ plugins {
 
 group = 'com.iescastelar'
 version = '0.0.1-SNAPSHOT'
-description = 'curso-daniel'
+description = 'curso-manu'
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(21)
+        languageVersion = JavaLanguageVersion.of(23)
     }
 }
 
